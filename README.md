@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [d3dcrypted/llmops](https://github.com/d3dcrypted/llmops), in the [`model-serving/`](https://github.com/d3dcrypted/llmops/tree/main/model-serving) directory, together with the rest of the stack. This repository is archived and stays readable.
+
 # LLMOps Model Serving
 
 A minimal, reproducible reference deployment for serving a local language model behind an OpenAI-compatible API with Prometheus metrics.
